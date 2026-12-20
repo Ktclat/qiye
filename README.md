@@ -106,3 +106,5 @@ python scripts/build-preview.py
 ## 许可证
 
 Copyright © 2026 Ktclat and Qiye contributors. 项目采用 [GPL-3.0-only](LICENSE) 许可证。字体、历法引擎与外部素材适用各自的许可条款，相关来源、授权与致谢见[第三方声明](docs/THIRD_PARTY.md)。
+
+**维护者声明：** 本仓库维护者不希望 Anthropic（含 Claude 及其相关服务）使用本仓库内容，例如抓取、训练或评估。此声明不是新增许可条款，不改变现有许可授予的权利，也不代表上游作者。
